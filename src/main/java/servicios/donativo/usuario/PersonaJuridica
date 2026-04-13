@@ -1,16 +1,24 @@
-public class PersonaHumana extends Donante {
-    private int edad;
-    private String dni;
-    private String genero;
-    private List<String> insignias;
+package servicios.donativo.usuario;
 
-    public PersonaHumana(String nombre, String direccion, String tipoDocumento, String dni, int edad, String genero, MedioDeContacto... contactos) {
+import servicios.donativo.MedioDeContacto;
+import java.util.ArrayList;
+import java.util.List;
+
+public class PersonaJuridica extends Donante {
+    private String tipo;
+    private String rubro;
+    private String cuit;
+    private List<PersonaHumana> representantes;
+
+    public PersonaJuridica(String nombre, String direccion, String tipoDocumento, String tipo, String rubro, String cuit, PersonaHumana representanteObligatorio, MedioDeContacto... contactos) {
         super(nombre, direccion, tipoDocumento, contactos);
     
-        this.edad = edad;
-        this.dni = dni;
-        this.genero = genero; 
-        this.insignias = new ArrayList<>(); 
+        this.tipo = tipo;
+        this.rubro = rubro; 
+        this.cuit = cuit;
+        this.representantes = new ArrayList<>();
+        this.representantes.add(representanteObligatorio); 
+        //Para que haya al menos uno. 
     }
 
 }
