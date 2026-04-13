@@ -5,20 +5,23 @@ import servicios.donativo.Subcategoria;
 
 import java.util.List;
 
-public class Beneficiario {
+public class Beneficiario extends Usuario{
+  private String tipoDeEntidad 
 
-    String tipoDeEntidad;
-
-
+  public Beneficiario(String nombre, String direccion, String tipoDocumento, String tipoDeEntidad, MedioDeContacto... contactos) {
+          super(nombre, direccion, tipoDocumento, contactos);
+          this.tipoDeEntidad = tipoDeEntidad;
+      }
+      
+  
   public void pedirDonacion(List<Subcategoria> subcategoriasPedidas, String noSeQUeEsEsto){
-    //TODO
+      //TODO
   }
 
-public void recibirDonacion(Donacion) {
+  public void recibirDonacion(Donacion unaDonacion) {
       //TODO
-}
-public void verDonaciones(){
-    //TODO
-
-    }
+  }
+  public void verDonaciones(){
+      //TODO
+  }
 }

@@ -1,0 +1,16 @@
+public class PersonaHumana extends Donante {
+    private int edad;
+    private String dni;
+    private String genero;
+    private List<String> insignias;
+
+    public PersonaHumana(String nombre, String direccion, String tipoDocumento, String dni, int edad, String genero, MedioDeContacto... contactos) {
+        super(nombre, direccion, tipoDocumento, contactos);
+    
+        this.edad = edad;
+        this.dni = dni;
+        this.genero = genero; 
+        this.insignias = new ArrayList<>(); 
+    }
+
+}
